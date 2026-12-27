@@ -714,6 +714,24 @@
       "settings": {
         "foreground": "#8bd49c"
       }
+    },
+    {
+      "scope": ["source.diff markup.inserted", "source.diff punctuation.definition.inserted"],
+      "settings": {
+        "foreground": "#8bd49c"
+      }
+    },
+    {
+      "scope": ["source.diff markup.deleted", "source.diff punctuation.definition.deleted"],
+      "settings": {
+        "foreground": "#de8383"
+      }
+    },
+    {
+      "scope": "source.diff",
+      "settings": {
+        "foreground": "#41505e"
+      }
     }
   ]
 }
