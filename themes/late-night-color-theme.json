@@ -225,9 +225,9 @@
     "minimap.warningHighlight": "#ebbf83",
     "minimapGutter.addedBackground": "#8bd49c",
     "minimapGutter.deletedBackground": "#c63535",
-    "minimapSlider.background": "#3c52503f",
-    "minimapSlider.hoverBackground": "#3c52506f",
-    "minimapSlider.activeBackground": "#3c52509f",
+    "minimapSlider.background": "#5e6a753f",
+    "minimapSlider.hoverBackground": "#5e6a755f",
+    "minimapSlider.activeBackground": "#5e6a757f",
 
     "notificationCenterHeader.background": "#242d34",
     "notificationCenterHeader.foreground": "#9da9b6",
