@@ -48,10 +48,10 @@
     "commandCenter.foreground": "#9da9b6",
     "commandCenter.border": "#242d34",
 
-    "diffEditor.removedLineBackground": "#c635356f",
-    "diffEditor.removedTextBackground": "#c635356f",
-    "diffEditor.insertedLineBackground": "#8bd49c3f",
-    "diffEditor.insertedTextBackground": "#8bd49c3f",
+    "diffEditor.removedLineBackground": "#c635353f",
+    "diffEditor.removedTextBackground": "#c635353f",
+    "diffEditor.insertedLineBackground": "#8bd49c28",
+    "diffEditor.insertedTextBackground": "#8bd49c28",
 
     "debugToolBar.background": "#242d34",
     "debugExceptionWidget.background": "#242d34",
