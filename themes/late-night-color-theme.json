@@ -6,7 +6,7 @@
     "errorForeground": "#de8383",
     "descriptionForeground": "#9da9b6",
     "disabledForeground": "#4e5964",
-    "focusBorder": "#333f4a",
+    "focusBorder": "#3c52508f",
     "contrastBorder": "#333f4a00",
 
     "activityBar.background": "#171d23",
