@@ -190,11 +190,13 @@
     "inputValidation.infoBorder": "#21495d",
 
     "gitDecoration.untrackedResourceForeground": "#8bd49c",
-    "gitDecoration.addedResourceForeground": "#8bd49c",
+    "gitDecoration.addedResourceForeground": "#71ab7f",
     "gitDecoration.deletedResourceForeground": "#de8383",
-    "gitDecoration.modifiedResourceForeground": "#ebbf83",
     "gitDecoration.conflictingResourceForeground": "#33ced8",
     "gitDecoration.ignoredResourceForeground": "#41505e",
+    "gitDecoration.modifiedResourceForeground": "#ebbf83",
+    "gitDecoration.stageModifiedResourceForeground": "#cea163",
+    "gitDecoration.stageDeletedResourceForeground": "#ba6565",
 
     "list.hoverBackground": "#1c242b",
     "list.hoverForeground": "#c3cdd7",
